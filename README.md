@@ -1,33 +1,51 @@
-# 📰 Blog Site
+# Blog Site
 
-A simple and elegant **Blog Website** built using HTML & CSS.  
-This design displays blog cards with images, titles, and short descriptions — perfect for practicing layout and responsive design.
+A simple multi-page blog-style website built with **HTML and CSS**. It presents article cards with images and navigation links to separate login and contact pages.
 
-----
+## Preview
 
-## ✨ Preview
+![Blog Site screenshot](./Image/Screenshot%202025-11-01%20121429.png)
 
-<p align="center">
-  <img src="./Image/Screenshot%202025-11-01%20121429.png" alt="Blog Site Preview" width="800" style="border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
-</p>
+## Features
 
-----
+- Blog-style card layout with images, titles, and excerpts.
+- Navigation between the home, login, and contact pages.
+- Separate CSS and image directories.
+- A simple layout suitable for practicing page structure and styling.
 
-## 🧩 Features
-- Responsive blog card layout  
-- Simple navigation bar with links (Home, Login, Contact)  
-- Clean and minimal UI  
-- Easy to customize and extend  
+## Built With
 
----
+- HTML5
+- CSS3
 
-## 🛠️ Technologies Used
-- **HTML5**
-- **CSS3**
+## Project Structure
 
-----
+```text
+Bolg_Project2/
+├── CSS/
+├── Image/
+├── pages/
+├── index.html
+└── README.md
+```
 
-## 🚀 How to Use
-1. Clone the repository  
+## Run Locally
+
+1. Clone the repository:
    ```bash
    git clone https://github.com/Abdalrahman7401/Bolg_Project2.git
+   ```
+2. Open `index.html` in your browser.
+
+## Current Limitations
+
+- The article text is placeholder content.
+- The visible “Read More” links are not connected to article detail pages.
+- The login and contact pages are frontend pages only; no authentication or message submission backend is included.
+
+## Possible Improvements
+
+- Replace placeholder excerpts with original article content.
+- Add a detail page for each article and connect every “Read More” link.
+- Improve responsive behavior and accessibility.
+- Add form validation and a backend only if real login/contact functionality is required.
